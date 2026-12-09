@@ -2,7 +2,7 @@
 
 A personal study app for Standard Fijian (Bauan): flashcards with spaced repetition (FSRS), every meaning of a word with examples in context, and usage and culture notes.
 
-Open it at **https://kinglauddd.github.io/vosa-vakaviti/**. On an iPhone, open it in Safari and use Share → Add to Home Screen.
+Open it at **https://malamala13.github.io/vosa-vakaviti/**. On an iPhone, open it in Safari and use Share → Add to Home Screen.
 
 This repository holds only the built web app. Progress is saved on your own device.
 
